@@ -1,0 +1,26 @@
+curl --request GET \
+  --url http://localhost:5000/api/vehicles \
+  --header 'User-Agent: insomnia/12.0.0'
+
+curl --request GET \
+  --url 'http://localhost:5000/api/vehicles/SR/123?=' \
+  --header 'User-Agent: insomnia/12.0.0'
+
+curl --request PUT \
+  --url 'http://localhost:5000/api/vehicles/SR/123/color?=' \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: insomnia/12.0.0' \
+  --data '{
+	"color":"green"
+}'
+
+curl --request POST \
+  --url http://localhost:5000/api/vehicles \
+  --header 'Content-Type: application/json' \
+  --header 'User-Agent: insomnia/12.0.0' \
+  --data '{
+	"ChassisSeries":"SR",
+	"ChassisNumber":123,
+  "type": "bus",
+  "color": "blue"
+}'

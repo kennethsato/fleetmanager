@@ -1,0 +1,146 @@
+type: collection.insomnia.rest/5.0
+name: FleetManager
+meta:
+  id: wrk_058c08fbba034f9c9315714d039391de
+  created: 1762913270549
+  modified: 1762992367667
+  description: ""
+collection:
+  - url: http://localhost:5000/api/vehicles
+    name: List
+    meta:
+      id: req_a4e02cfe72c6430e97a0bce24230e40e
+      created: 1762913279293
+      modified: 1762992816421
+      isPrivate: false
+      description: ""
+      sortKey: -1762913279293
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    authentication:
+      type: none
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/api/vehicles
+    name: Create
+    meta:
+      id: req_a22d4a39bbe44833b9da404550e4c23c
+      created: 1762913707878
+      modified: 1762992797696
+      isPrivate: false
+      description: ""
+      sortKey: -1760864132474.75
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"ChassisSeries":"SR",
+        	"ChassisNumber":123,
+          "type": "bus",
+          "color": "blue"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.0.0
+    authentication:
+      type: none
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/api/vehicles/SR/123
+    name: Find
+    meta:
+      id: req_26cafee95dad4d54bbf03763af121748
+      created: 1762991458843
+      modified: 1762992846624
+      isPrivate: false
+      description: ""
+      sortKey: -1761888705883.875
+    method: GET
+    parameters:
+      - id: pair_b19b74631ed542a7a14101f8ef9dcf22
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+        id: pair_038716aff61d4d39af37d4ad427972bd
+    authentication:
+      type: none
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/api/vehicles/SR/123/color
+    name: UpdateColor
+    meta:
+      id: req_fc4969f135b248a9b4402f92e0cd8306
+      created: 1762991542118
+      modified: 1762992825723
+      isPrivate: false
+      description: ""
+      sortKey: -1761376419179.3125
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"color":"green"
+        }
+    parameters:
+      - id: pair_b19b74631ed542a7a14101f8ef9dcf22
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.0.0
+        id: pair_038716aff61d4d39af37d4ad427972bd
+    authentication:
+      type: none
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_59ec5d7660b7ff6583a98d5dea06ccc9b8641c14
+    created: 1762913270568
+    modified: 1762913270568
+environments:
+  name: Base Environment
+  meta:
+    id: env_59ec5d7660b7ff6583a98d5dea06ccc9b8641c14
+    created: 1762913270561
+    modified: 1762913270561
+    isPrivate: false
